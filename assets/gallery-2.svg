@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#90EE90"/>
+  <circle cx="200" cy="150" r="40" fill="#FF6347"/>
+  <circle cx="150" cy="100" r="12" fill="#FFB6C1"/>
+  <circle cx="250" cy="100" r="12" fill="#FFB6C1"/>
+  <rect x="100" y="180" width="200" height="10" fill="#8B4513"/>
+  <text x="200" y="280" font-size="20" text-anchor="middle" fill="#333">Sports Activities</text>
+</svg>

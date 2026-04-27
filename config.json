@@ -1,0 +1,158 @@
+{
+  "school": {
+    "name": "Global Public School",
+    "tagline": "Excellence in Education",
+    "description": "Premium CBSE Education in Kochi, Kerala. Quality Education, Discipline, Innovation & Success.",
+    "logo": "assets/logo.png",
+    "favicon": "assets/logo.png"
+  },
+  "contact": {
+    "address": "Kochi, Kerala 682308, India",
+    "phone": "+91 98765 43210",
+    "email": "info@globalpublicschool.edu",
+    "whatsapp": "+919876543210",
+    "workingHours": {
+      "weekdays": "8:00 AM - 4:00 PM",
+      "saturday": "8:00 AM - 1:00 PM"
+    }
+  },
+  "social": {
+    "facebook": "https://facebook.com/globalpublicschool",
+    "twitter": "https://twitter.com/globalpublicschool",
+    "instagram": "https://instagram.com/globalpublicschool",
+    "youtube": "https://youtube.com/globalpublicschool"
+  },
+  "map": {
+    "latitude": 9.95,
+    "longitude": 76.3,
+    "embedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3928.7490123456789!2d76.3!3d9.95!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b080d5c5c5c5c5d%3A0x1234567890abcdef!2sGlobal%20Public%20School%2C%20Kochi!5e0!3m2!1sen!2sin!4v1234567890"
+  },
+  "colors": {
+    "primary": "#1a7d4a",
+    "secondary": "#2d9d5f",
+    "accent": "#0066cc",
+    "highlight": "#ff8c00",
+    "dark": "#001f3f",
+    "light": "#f8f9fa"
+  },
+  "admissions": {
+    "year": "2026-27",
+    "classes": [
+      "I", "II", "III", "IV", "V",
+      "VI", "VII", "VIII",
+      "IX", "X",
+      "XI", "XII"
+    ]
+  },
+  "stats": {
+    "students": 500,
+    "staff": 50,
+    "focusedLearning": 100,
+    "topResults": 95
+  },
+  "facilities": [
+    {
+      "name": "Computer Lab",
+      "description": "Modern computer lab with latest technology and high-speed internet",
+      "icon": "fa-microchip"
+    },
+    {
+      "name": "Science Lab",
+      "description": "Well-equipped science laboratory for practical learning",
+      "icon": "fa-flask"
+    },
+    {
+      "name": "Library",
+      "description": "Extensive collection of books and digital resources",
+      "icon": "fa-book"
+    },
+    {
+      "name": "CCTV Security",
+      "description": "24/7 surveillance for student safety and security",
+      "icon": "fa-camera"
+    },
+    {
+      "name": "Transport",
+      "description": "Safe and comfortable transportation with trained drivers",
+      "icon": "fa-bus"
+    },
+    {
+      "name": "Playground",
+      "description": "Spacious playground for sports and outdoor activities",
+      "icon": "fa-futbol"
+    },
+    {
+      "name": "Activity Rooms",
+      "description": "Dedicated spaces for art, music, and creative activities",
+      "icon": "fa-palette"
+    },
+    {
+      "name": "Smart Classes",
+      "description": "Interactive smart boards and digital learning tools",
+      "icon": "fa-chalkboard"
+    }
+  ],
+  "whyChooseUs": [
+    {
+      "title": "Experienced Teachers",
+      "description": "Highly qualified faculty with years of expertise in their respective fields",
+      "icon": "fa-chalkboard-user"
+    },
+    {
+      "title": "Smart Classrooms",
+      "description": "Interactive learning with modern technology and digital resources",
+      "icon": "fa-laptop"
+    },
+    {
+      "title": "Safe Campus",
+      "description": "24/7 CCTV surveillance and trained security personnel",
+      "icon": "fa-shield"
+    },
+    {
+      "title": "Sports & Activities",
+      "description": "Comprehensive sports programs and extracurricular activities",
+      "icon": "fa-basketball"
+    },
+    {
+      "title": "Value Based Education",
+      "description": "Character development and moral values integrated in curriculum",
+      "icon": "fa-heart"
+    },
+    {
+      "title": "English Medium Excellence",
+      "description": "International standard English medium education with global perspective",
+      "icon": "fa-globe"
+    }
+  ],
+  "testimonials": [
+    {
+      "text": "Global Public School has transformed my child's academic journey. The teachers are dedicated and the facilities are world-class. Highly recommended!",
+      "author": "Rajesh Kumar",
+      "relation": "Parent",
+      "rating": 5
+    },
+    {
+      "text": "The discipline, values, and quality education provided here are exceptional. My daughter has grown into a confident and responsible individual.",
+      "author": "Priya Sharma",
+      "relation": "Parent",
+      "rating": 5
+    },
+    {
+      "text": "The holistic approach to education at GPS ensures that students excel not just academically but also in sports and extracurricular activities.",
+      "author": "Arun Menon",
+      "relation": "Parent",
+      "rating": 5
+    }
+  ],
+  "seo": {
+    "title": "Global Public School - Quality Education & Excellence",
+    "description": "Global Public School - Premium CBSE Education in Kochi, Kerala. Quality Education, Discipline, Innovation & Success. Admissions Open 2026-27.",
+    "keywords": "Global Public School, CBSE School, Kochi, Kerala, Quality Education, Admissions, School",
+    "author": "Global Public School",
+    "ogImage": "assets/logo.png"
+  },
+  "analytics": {
+    "googleAnalyticsId": "G-XXXXXXXXXX",
+    "enabled": false
+  }
+}

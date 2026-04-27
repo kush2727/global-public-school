@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#FFE4B5"/>
+  <polygon points="200,50 250,150 150,150" fill="#FFD700"/>
+  <polygon points="100,100 130,160 70,160" fill="#FF69B4"/>
+  <polygon points="300,100 330,160 270,160" fill="#FF69B4"/>
+  <circle cx="200" cy="200" r="30" fill="#FF6347"/>
+  <text x="200" y="280" font-size="20" text-anchor="middle" fill="#333">Annual Events</text>
+</svg>
